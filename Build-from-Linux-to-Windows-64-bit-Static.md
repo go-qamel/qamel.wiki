@@ -1,8 +1,8 @@
 There are three steps for building static QML app from Linux for Windows 64-bit :
 
-- Build static Qt for Windows using MXE.
-- Set up new profile.
-- Build the app.
+- [Build static Qt for Windows using MXE.](#build-static-qt-for-windows-using-mxe)
+- [Set up new profile.](#set-up-new-profile)
+- [Build the app.](#build-the-app)
 
 Build static Qt for Windows using MXE
 ---
