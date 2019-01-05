@@ -66,7 +66,7 @@ Once static Qt installed, we need to create a new profile for `qamel`. In this t
 qamel profile setup linux_static
 ```
 
-he command above will ask you to submit the information about your OS, build mode, and path to the static Qt that you've installed before. Once finished, it should look like this :
+The command above will ask you to submit the information about your OS, build mode, and path to the static Qt that you've installed before. Once finished, it should look like this :
 
 ```
 Thanks for using qamel, QML's binding for Go.
