@@ -1,8 +1,8 @@
 There are three steps for building static QML app in Linux :
 
-- Build Qt statically from source.
-- Set up new profile.
-- Build the app.
+- [Build Qt statically from source.](build-qt-statically-from-source)
+- [Set up new profile.](#set-up-new-profile)
+- [Build the app.](#build-the-app)
 
 Build Qt statically from source
 ---
