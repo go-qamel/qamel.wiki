@@ -9,6 +9,6 @@ In theory, `qamel` supports Linux, MacOS and Windows. Unfortunately, since I onl
 From Linux
 ---
 
-- To Linux static.
-- To Windows 32-bit static.
-- To Windows 64-bit static.
+- [To Linux static](https://github.com/RadhiFadlillah/qamel/wiki/Build-from-Linux-to-Linux-Static).
+- [To Windows 32-bit static](https://github.com/RadhiFadlillah/qamel/wiki/Build-from-Linux-to-Windows-32-bit-Static).
+- [To Windows 64-bit static](https://github.com/RadhiFadlillah/qamel/wiki/Build-from-Linux-to-Windows-64-bit-Static).
