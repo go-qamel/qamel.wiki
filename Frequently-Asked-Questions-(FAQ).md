@@ -20,7 +20,7 @@ General
 
 ### Why another QML binding ?
 
-As far as I know, there are only two QML binding exist for Go: `go-qml` and `therecipe/qt`. Right now, `go-qml` is not actively maintained anymore, and it's not working anymore since Go 1.7. On the other hand, `therecipe/qt` is still actively maintained, however it uses LGPL license which make it can't be used for proprietary app. So, I've decided to create a new one. 
+As far as I know, there are only two QML binding exist for Go: [`go-qml`](https://github.com/go-qml/qml) and [`therecipe/qt`](https://github.com/therecipe/qt). Right now, `go-qml` is not actively maintained anymore, and it's not [working](https://github.com/go-qml/qml/issues/179) anymore since Go 1.7. On the other hand, `therecipe/qt` is still actively maintained, however it uses LGPL license which make it not exactly suitable for proprietary app. So, I've decided to create a new one. 
 
 ### How does it compare to `therecipe/qt` ?
 
@@ -32,12 +32,11 @@ On the other hand, there are some differences between `qamel` and `therecipe/qt`
 * Because `qamel` only binds the small set of Qt's class, most of the time the build process will be faster than `therecipe/qt`.
 * In `qamel`, the binding code is manually written, which make the binding installation process really fast. On the other hand, in `therecipe/qt` the binding code is generated when you run the setup. This makes the installation time quite long, and there are no godoc available. However, this way, it could supports all Qt's modules, no matter what version of Qt that installed on your system.
 * `therecipe/qt` supports many deployment targets, i.e. Linux, Windows, macOS, Android, Sailfish, Ubuntu Touch, WASM, and iOS. On the other hand, **theoretically**, `qamel` supports deploying app from and to Linux, Windows and MacOS. However, since I only have Linux system, I only able to test deploying from Linux to Linux, Linux static, and Windows static.
-* `therecipe/qt` is released under LGPL license which make it's not suitable for proprietary app. There are plans for commercial license, but until now there are no final words from **@therecipe**. On the other hand, `qamel` is released under MIT license, which AFAIK means you can do whatever you want with this binding.
+* `therecipe/qt` is released under LGPL license which make it's not really suitable for proprietary app. There are [plans](https://github.com/therecipe/qt/issues/259) for commercial license, but until now there are no final words from **@therecipe**. On the other hand, `qamel` is released under MIT license, which AFAIK means you can do whatever you want with this binding.
 
 The bottom lines are :
 
-* If you want to create a proprietary app, uses `qamel`.
-* If you only need to use QML instead of all Qt's modules, `qamel` might be enough for you.
+* If you want to create a proprietary app which only uses QML instead of all Qt's modules, `qamel` might be enough for you.
 * For other purposes, you might be better with `therecipe/qt`.
 
 ### What is the status for this binding ?
