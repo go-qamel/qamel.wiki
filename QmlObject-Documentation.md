@@ -174,4 +174,4 @@ For `QmlObject`, `qamel` only supports following data types :
 - `bool`
 - `string`
 
-For more complex type like array, map, or struct, you have to encode it to `string` which later can be decoded easily in QML or Go.
+For more complex type like array, map, or struct, you have to encode it to JSON `string` which later can be decoded easily in QML or Go.
