@@ -1,6 +1,3 @@
-Contents
----
-
 ### [General](#general-1)
 * [Why another QML binding ?](#why-another-qml-binding-)
 * [How does it compare to `therecipe/qt` ?](#how-does-it-compare-to-therecipeqt-)
