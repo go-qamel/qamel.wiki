@@ -22,10 +22,10 @@ Build static Qt for Windows using MXE
     cd /home/radhi/MXE
     ```
 
-3. Inside the MXE directory, build static Qt for Windows 64-bit. It might take a long time, depending on your system. Fortunately, `qamel` only uses some Qt modules, i.e. module `qml`, `quick`, `widgets` and `svg`, so we don't have to build all Qt modules :
+3. Inside the MXE directory, build static Qt for Windows 64-bit. It might take a long time, depending on your system :
 
     ```
-    make MXE_TARGETS="x86_64-w64-mingw32.static" qtbase qtsvg qtquickcontrols qtquickcontrols2
+    make MXE_TARGETS="x86_64-w64-mingw32.static" cc cairo harfbuzz qt5
     ```
 
 4. Once build process finished, add `<MXE dir>/usr/bin` to your `$PATH`. This can be done by adding your `.profile` file with following line :
