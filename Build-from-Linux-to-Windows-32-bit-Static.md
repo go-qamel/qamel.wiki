@@ -1,10 +1,10 @@
-There are three steps for building QML app with shared binding from Linux for Windows 32-bit :
+There are three steps for building static QML app from Linux to Windows 32-bit :
 
-- [Build shared Qt for Windows using MXE.](#build-shared-qt-for-windows-using-mxe)
+- [Build static Qt for Windows using MXE.](#build-static-qt-for-windows-using-mxe)
 - [Set up new profile.](#set-up-new-profile)
 - [Build the app.](#build-the-app)
 
-Build shared Qt for Windows using MXE
+Build static Qt for Windows using MXE
 ---
 
 [MXE](https://mxe.cc/) (M cross environment) is a Makefile that compiles a cross compiler and cross compiles many free libraries such as SDL and Qt.
@@ -15,37 +15,30 @@ Build shared Qt for Windows using MXE
     git clone https://github.com/mxe/mxe.git /home/radhi/MXE
     ```
 
-
 2. From terminal, enter the MXE directory :
 
     ```
     cd /home/radhi/MXE
     ```
 
-3. Inside the MXE directory, build shared Qt for Windows 32-bit. It might take a long time, depending on your system :
+3. Inside the MXE directory, build static Qt for Windows 32-bit. It might take a long time, depending on your system :
 
     ```
-    make MXE_TARGETS="i686-w64-mingw32.shared" cc cairo harfbuzz qt5
+    make MXE_TARGETS="i686-w64-mingw32.static" cc cairo harfbuzz qt5
     ```
 
-4. Once build process finished, add `<MXE dir>/usr/bin` to your `$PATH`. This can be done by adding your `.profile` file with following line :
-
-    ```
-    export PATH=<MXE dir>/usr/bin:$PATH
-    ```
-
-5. Now shared Qt5 for Windows 32-bit has been installed and ready to use.
+4. Now static Qt5 for Windows 32-bit has been installed and ready to use.
 
 Set up new profile
 ---
 
-Once Qt installed, we need to create a new profile for `qamel`. In this tutorial, we will create a profile named `win_32_shared` by running :
+Once static Qt installed, we need to create a new profile for `qamel`. In this tutorial, we will create a profile named `win_32_static` by running :
 
 ```
-qamel profile setup win_32_shared
+qamel profile setup win_32_static
 ```
 
-The command above will ask you to submit the information about your OS, build mode, and path to the Qt that you've installed before. Once finished, it should look like this :
+The command above will ask you to submit the information about your OS, build mode, and path to the static Qt that you've installed before. Once finished, it should look like this :
 
 ```
 Thanks for using qamel, QML's binding for Go.
@@ -67,19 +60,23 @@ Use static mode (y/n, default n) : y
 Please specify the *full path* to your Qt's tools directory.
 This might be different depending on your platform or your target. For example, in Linux with Qt 5.11.1, the tools are located in $HOME/Qt5.11.1/5.11.1/gcc_64/bin/
 
-Qt tools dir : /home/radhi/MXE/usr/i686-w64-mingw32.shared/qt5/bin/
+Qt tools dir : /home/radhi/MXE/usr/i686-w64-mingw32.static/qt5/bin/
 qmake        : found
 moc          : found
 rcc          : found
 
-Please specify the *full path* to your C and C++ compiler.
+Please specify the *full path* to your compiler.
 Keep it empty to use the default compiler on your system.
 
-C compiler (default gcc)   : /home/radhi/MXE/usr/bin/i686-w64-mingw32.shared-gcc
-C++ compiler (default g++) : /home/radhi/MXE/usr/bin/i686-w64-mingw32.shared-g++
+C compiler (default gcc)   : /home/radhi/MXE/usr/bin/i686-w64-mingw32.static-gcc
+C++ compiler (default g++) : /home/radhi/MXE/usr/bin/i686-w64-mingw32.static-g++
+
+Since you are targeting Windows, you might want to set icon for your executable file. To do so, please specify the *full path* to windres on your system. It's usually located in the directory where MinGW is installed.
+
+Path to windres : /home/radhi/MXE/usr/bin/i686-w64-mingw32.static-windres
 
 Generating some code for binding...done
-Saving profile win_32_shared...done
+Saving profile win_32_static...done
 
 Setup finished.
 Now you can get started on your own QML app.
@@ -88,8 +85,8 @@ Now you can get started on your own QML app.
 Build the app
 ---
 
-Once shared Qt installed and the profile created, the last thing to do is to build our `qamel` app using the shared Qt. To do that, run `qamel build` using profile that we've created before :
+Once static Qt installed and the profile created, the last thing to do is to build our `qamel` app using the static Qt. To do that, run `qamel build` using profile that we've created before :
 
 ```
-qamel build -p win_32_shared
+qamel build -p win_32_static
 ```
