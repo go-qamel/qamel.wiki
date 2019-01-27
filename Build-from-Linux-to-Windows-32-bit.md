@@ -33,10 +33,10 @@ Build Qt for Windows using MXE
 Set up new profile
 ---
 
-Once Qt installed, we need to create a new profile for `qamel`. In this tutorial, we will create a profile named `win_32_shared` by running :
+Once Qt installed, we need to create a new profile for `qamel`. In this tutorial, we will create a profile named `win_32` by running :
 
 ```
-qamel profile setup win_32_shared
+qamel profile setup win_32
 ```
 
 The command above will ask you to submit the information about your OS, build mode, and path to the Qt that you've installed before. Once finished, it should look like this :
@@ -78,7 +78,7 @@ Since you are targeting Windows, you might want to set icon for your executable 
 Path to windres : /home/radhi/MXE/usr/bin/i686-w64-mingw32.shared-windres
 
 Generating some code for binding...done
-Saving profile win_32_shared...done
+Saving profile win_32...done
 
 Setup finished.
 Now you can get started on your own QML app.
@@ -90,5 +90,5 @@ Build the app
 Once Qt installed and the profile created, the last thing to do is to build our `qamel`. To do that, run `qamel build` using profile that we've created before :
 
 ```
-qamel build -p win_32_shared
+qamel build -p win_32
 ```
