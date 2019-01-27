@@ -1,4 +1,8 @@
-As usual, we will create a simple "Hello World" app. First create a directory in `GOPATH` for your application. For example `$GOPATH/src/hello-world`. After that, create `main.go` within the directory, then write following codes :
+As usual, we will create a simple "Hello World" app :
+
+![Hello world screenshot](https://raw.githubusercontent.com/RadhiFadlillah/qamel/master/example/hello-world/screenshot.png)
+
+First create a directory in `GOPATH` for your application. For example `$GOPATH/src/hello-world`. After that, create `main.go` within the directory, then write following codes :
 
 ```go
 package main
@@ -54,12 +58,4 @@ $GOPATH/src/hello-world/
     └── main.qml
 ```
 
-Once finished, all you need to do is build it. To do that, open terminal in the project directory, then run :
-
-```
-qamel build
-```
-
-Wait a moment until the build finished. Once finished, you can run the executable file, and it should shows something like this :
-
-![Hello world screenshot](https://raw.githubusercontent.com/RadhiFadlillah/qamel/master/example/hello-world/screenshot.png)
+Once finished, all you need to do is [build the app](https://github.com/RadhiFadlillah/qamel/wiki/Building-Application) and run it.
