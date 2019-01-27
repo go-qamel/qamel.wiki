@@ -1,9 +1,17 @@
 Qamel is a simple QML binding for Go, heavily inspired by [`therecipe/qt`](https://github.com/therecipe/qt).
 
+Installation
+---
+
+You can install this binding by running :
+
+```
+go get -u -v github.com/RadhiFadlillah/qamel/qamel
+```
+
 Resources
 ---
 
-- [Installation](https://github.com/RadhiFadlillah/qamel/wiki/Installation)
 - [CLI usage](https://github.com/RadhiFadlillah/qamel/wiki/CLI-Usage)
 - [Getting started](https://github.com/RadhiFadlillah/qamel/wiki/Getting-Started)
 - [Integrating QML and Go](https://github.com/RadhiFadlillah/qamel/wiki/Integrating-QML-and-Go)
