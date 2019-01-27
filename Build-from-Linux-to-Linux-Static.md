@@ -1,6 +1,6 @@
 There are three steps for building static QML app in Linux :
 
-- [Build Qt statically from source.](build-qt-statically-from-source)
+- [Build Qt statically from source.](#build-qt-statically-from-source)
 - [Set up new profile.](#set-up-new-profile)
 - [Build the app.](#build-the-app)
 
@@ -88,16 +88,16 @@ Use static mode (y/n, default n) : y
 Please specify the *full path* to your Qt's tools directory.
 This might be different depending on your platform or your target. For example, in Linux with Qt 5.11.1, the tools are located in $HOME/Qt5.11.1/5.11.1/gcc_64/bin/
 
-Qt tools dir : /home/radhi/Qt/Qt5.12.0.Static/bin/
+Qt tools dir : /home/radhi/Qt5.12.0-static/bin/
 qmake        : found
 moc          : found
 rcc          : found
 
-Please specify the *full path* to your C and C++ compiler.
+Please specify the *full path* to your compiler.
 Keep it empty to use the default compiler on your system.
 
-C compiler (default gcc)   : 
-C++ compiler (default g++) : 
+C compiler (default gcc)   : gcc
+C++ compiler (default g++) : g++
 
 Generating some code for binding...done
 Saving profile linux_static...done
