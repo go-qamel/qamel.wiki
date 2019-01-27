@@ -1,4 +1,4 @@
-There are three steps for building static QML app from Linux for Windows 64-bit :
+There are three steps for building static QML app from Linux to Windows 64-bit :
 
 - [Build static Qt for Windows using MXE.](#build-static-qt-for-windows-using-mxe)
 - [Set up new profile.](#set-up-new-profile)
@@ -28,13 +28,7 @@ Build static Qt for Windows using MXE
     make MXE_TARGETS="x86_64-w64-mingw32.static" cc cairo harfbuzz qt5
     ```
 
-4. Once build process finished, add `<MXE dir>/usr/bin` to your `$PATH`. This can be done by adding your `.profile` file with following line :
-
-    ```
-    export PATH=<MXE dir>/usr/bin:$PATH
-    ```
-
-5. Now static Qt5 for Windows 64-bit has been installed and ready to use.
+4. Now static Qt5 for Windows 64-bit has been installed and ready to use.
 
 Set up new profile
 ---
@@ -72,17 +66,22 @@ qmake        : found
 moc          : found
 rcc          : found
 
-Please specify the *full path* to your C and C++ compiler.
+Please specify the *full path* to your compiler.
 Keep it empty to use the default compiler on your system.
 
 C compiler (default gcc)   : /home/radhi/MXE/usr/bin/x86_64-w64-mingw32.static-gcc
 C++ compiler (default g++) : /home/radhi/MXE/usr/bin/x86_64-w64-mingw32.static-g++
+
+Since you are targeting Windows, you might want to set icon for your executable file. To do so, please specify the *full path* to windres on your system. It's usually located in the directory where MinGW is installed.
+
+Path to windres : /home/radhi/MXE/usr/bin/x86_64-w64-mingw32.static-windres
 
 Generating some code for binding...done
 Saving profile win_64_static...done
 
 Setup finished.
 Now you can get started on your own QML app.
+
 ```
 
 Build the app
