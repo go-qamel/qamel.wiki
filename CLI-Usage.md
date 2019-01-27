@@ -6,7 +6,7 @@ Main Command
 The main command can be used by running `qamel` in terminal :
 
 ```
-$ qamel
+$ qamel -h
 qamel is tools and binding for creating GUI app in Go using Qt + QML
 
 Usage:
@@ -29,13 +29,14 @@ Build Command
 The build command can be used by running `qamel build`. As the name implies, it's used to build your QML app.
 
 ```
-$ qamel build
+$ qamel build -h
 Build QML app
 
 Usage:
   qamel build [flags]
 
 Flags:
+      --copy-deps        copy dependencies for app with dynamic linking
   -h, --help             help for build
   -o, --output string    location for executable file
   -p, --profile string   profile that used for building app
@@ -48,7 +49,7 @@ Profile Command
 This command is used to manage the profile for QML's binding, e.g. setting up a new profile, deleting or printing the available profiles. It can be accessed by running `qamel profile`.
 
 ```
-$ qamel profile
+$ qamel profile -h
 Manage profiles for QML's binding
 
 Usage:
