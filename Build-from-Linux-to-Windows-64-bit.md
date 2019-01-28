@@ -86,7 +86,7 @@ Now you can get started on your own QML app.
 Build the app
 ---
 
-Once Qt installed and the profile created, the last thing to do is to build our `qamel`. To do that, run `qamel build` using profile that we've created before :
+Once Qt installed and the profile created, the last thing to do is to build our `qamel` app. To do that, run `qamel build` using profile that we've created before :
 
 ```
 qamel build -p win_64
