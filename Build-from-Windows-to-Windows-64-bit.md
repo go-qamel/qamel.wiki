@@ -1,4 +1,4 @@
-There are three steps for building QML app from Linux to Windows 64-bit :
+There are three steps for building QML app from Windows to Windows 64-bit :
 
 - [Install Qt using MSYS2.](#install-qt-using-msys2)
 - [Set up new profile.](#set-up-new-profile)
