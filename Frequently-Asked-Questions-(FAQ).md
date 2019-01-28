@@ -31,7 +31,7 @@ On the other hand, there are some differences between `qamel` and `therecipe/qt`
 * `therecipe/qt` is binding for **ALL** Qt's modules, while `qamel` only binds several Qt's classes that used for creating a simple QML app, i.e. `QApplication`, `QQuickView` and `QQMLApplicationEngine`.
 * Because `qamel` only binds the small set of Qt's class, most of the time the build process will be faster than `therecipe/qt`.
 * In `qamel`, the binding code is manually written, which make the binding installation process really fast. On the other hand, in `therecipe/qt` the binding code is generated when you run the setup. This makes the installation time quite long, and there are no godoc available. However, this way, it could supports all Qt's modules, no matter what version of Qt that installed on your system.
-* `therecipe/qt` supports many deployment targets, i.e. Linux, Windows, macOS, Android, Sailfish, Ubuntu Touch, WASM, and iOS. On the other hand, **theoretically**, `qamel` supports deploying app from and to Linux, Windows and MacOS. However, since I only have Linux system, I only able to test deploying from Linux to Linux, Linux static, and Windows static.
+* `therecipe/qt` supports many deployment targets, i.e. Linux, Windows, macOS, Android, Sailfish, Ubuntu Touch, WASM, and iOS. On the other hand, `qamel` only supports deploying app from and to Linux and Windows. I don't have any Mac device, so I haven't test it there. However, theoretically it should work as well.
 * `therecipe/qt` is released under LGPL license which make it's not really suitable for proprietary app. There are [plans](https://github.com/therecipe/qt/issues/259) for commercial license, but until now there are no final words from **@therecipe**. On the other hand, `qamel` is released under MIT license, which AFAIK means you can do whatever you want with this binding.
 
 The bottom lines are :
@@ -69,4 +69,4 @@ Just like other open source projects, you can make a contribution by submitting 
 
 ### How to make a donation ?
 
-If you like this project, you can donate to me via [PayPal](https://www.paypal.me/RadhiFadlillah).
+If you like this project, you can donate to me via [PayPal](https://www.paypal.me/RadhiFadlillah). If you don't want to donate money, but have any spare key for Linux game on Steam or GOG, I accept those as well :).
