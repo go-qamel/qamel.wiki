@@ -53,7 +53,7 @@ Static linking is often the easiest way to distribute an application on Linux si
     - `-nomake tools` until `-nomake tests` means Qt will not build the tools, example and the tests.
     - `-skip qtwebengine` because I won't use it.
 
-4. Wait until configuration finished, then run `make -j4` to build Qt statically. Replace the `4` with number of CPU core that available on your system. It might take a long time, depending on your system.
+4. Wait until configuration finished, then run `make -j4` to build Qt statically. Replace the `4` with number of CPU core that available on your system. It might take a long time, depending on your system. The build process might take a long time. In my case, it took almost 3 hours, so you might want to sleep or do anything else while it building.
 5. Once the build process finished, install it using `make install`.
 6. Once finished, static version of Qt will be installed in the specified prefix, in this case is `/home/radhi/Qt5.12.0.Static`.
 
