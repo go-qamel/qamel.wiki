@@ -1,4 +1,6 @@
-In theory, `qamel` supports Linux, Mac OS and Windows. Unfortunately, since I don't have Mac OS machine, I haven't test it there. However, at its root, the build process in `qamel` only consisted of three steps :
+> In theory, `qamel` supports Linux, Mac OS and Windows. Unfortunately, since I don't have Mac OS machine, I haven't test it there. 
+
+At its root, the build process in `qamel` consisted of three steps :
 
 - Installing the suitable Qt version.
 - Setting up the profile for `qamel` build.
@@ -8,13 +10,29 @@ Between those three steps, the hardest part is installing Qt on your system. If 
 
 Qt by default only supports dynamic linking, so if you want to build a static app, you need to build Qt manually. Same with cross compiling. For example, if you are using Arch Linux and want to build a Windows app, you need to build Qt using [MXE](https://mxe.cc/) first. And, since Qt is a huge library, it take a really long time to build it. In my case, it took almost three hours to build static Qt in Linux.
 
-To avoid this problem, you can use Docker [image](https://hub.docker.com/r/radhifadlillah/qamel) to build your app :
+With that said, there are two ways of building `qamel` app: using Docker image or by setting up manually.
+
+Using Docker Image
+---
 
 - Make sure `qamel` and `docker` is already installed on your system and accessible from your `$PATH`.
 - Enter your project's directory from terminal by running `cd $GOPATH/src/project-dir`.
-- Run `qamel docker <target>` and wait until the build finished. Possible [targets](https://hub.docker.com/r/radhifadlillah/qamel/tags) are "linux", "linux-static", "win32", "win32-static", "win64" and "win64-static". For more details, check documentation for [CLI usage](https://github.com/RadhiFadlillah/qamel/wiki/CLI-Usage).
+- Run `qamel docker <target>` and wait until the build finished. 
 
-However, if you don't want to use Docker or want to do the installation process manually, you can follow the links on this table :
+There are several [targets](https://hub.docker.com/r/radhifadlillah/qamel/tags) that already supported :
+- linux
+- linux-static
+- win32
+- win32-static
+- win64
+- win64-static
+
+For more details, check documentation for [CLI usage](https://github.com/RadhiFadlillah/qamel/wiki/CLI-Usage).
+
+Manual Set Up
+---
+
+If you don't want to use Docker or want to do the installation process manually, you can follow the links on this table.
 
 | To ↓ From →           | Linux                                             | Windows                                             | MacOS |
 |:---------------------:|:-------------------------------------------------:|:---------------------------------------------------:|:-----:|
