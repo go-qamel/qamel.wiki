@@ -1,10 +1,20 @@
-In `qamel`, you can easily [build](https://github.com/RadhiFadlillah/qamel/wiki/CLI-Usage#build-command) your app by running `qamel build` inside your project's root directory. However, to deploy your application to another operating system, there might be additional steps that you have to take, depending on your OS and the target OS.
+In theory, `qamel` supports Linux, Mac OS and Windows. Unfortunately, since I don't have Mac OS machine, I haven't test it there. However, at its root, the build process in `qamel` only consisted of three steps :
 
-In theory, `qamel` supports Linux, MacOS and Windows. Unfortunately, since I don't have MacOS machine, I haven't test it there. However, at its root, the build process in `qamel` only consists of three steps :
-
-- Getting and installing the suitable Qt version.
+- Installing the suitable Qt version.
 - Setting up the profile for `qamel` build.
 - Build the app using `qamel build -p <profileName>`.
+
+Between those three steps, the hardest part is installing Qt on your system. If you are only building for your operating system, you can simply use the [official](https://www.qt.io/download) Qt's installer. The problem is when you want to cross-compile to other operating system or when you are building a static app. 
+
+Qt by default only supports dynamic linking, so if you want to build a static app, you need to build Qt manually. Same with cross compiling. For example, if you are using Arch Linux and want to build a Windows app, you need to build Qt using [MXE](https://mxe.cc/) first. And, since Qt is a huge library, it take a really long time to build it. In my case, it took almost three hours to build static Qt in Linux.
+
+To avoid this problem, you can use Docker [image](https://hub.docker.com/r/radhifadlillah/qamel) to build your app :
+
+- Make sure `qamel` and `docker` is already installed on your system and accessible from your `$PATH`.
+- Enter your project's directory from terminal by running `cd $GOPATH/src/project-dir`.
+- Run `qamel docker <target>` and wait until the build finished. Possible [targets](https://hub.docker.com/r/radhifadlillah/qamel/tags) are "linux", "linux-static", "win32", "win32-static", "win64" and "win64-static". For more details, check documentation for [CLI usage](https://github.com/RadhiFadlillah/qamel/wiki/CLI-Usage).
+
+However, if you don't want to use Docker or want to do the installation process manually, you can follow the links on this table :
 
 | To ↓ From →           | Linux                                             | Windows                                             | MacOS |
 |:---------------------:|:-------------------------------------------------:|:---------------------------------------------------:|:-----:|
