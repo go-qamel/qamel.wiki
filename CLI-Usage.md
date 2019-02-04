@@ -6,14 +6,14 @@ Main Command
 The main command can be used by running `qamel` in terminal :
 
 ```
-$ qamel -h
-qamel is tools and binding for creating GUI app in Go using Qt + QML
+$ qamel -hqamel is tools and binding for creating GUI app in Go using Qt + QML
 
 Usage:
   qamel [command]
 
 Available Commands:
   build       Build QML app
+  docker      Build QML app using Docker image
   help        Help about any command
   profile     Manage profiles for QML's binding
 
@@ -41,6 +41,26 @@ Flags:
   -o, --output string    location for executable file
   -p, --profile string   profile that used for building app
   -t, --tags strings     space-separated list of build tags to satisfied during the build
+```
+
+Docker Command
+---
+
+This command is used to build app using existing Docker image. It's useful if you don't want to install or build a specific Qt version in your system. It can be accessed by running `qamel docker`.
+
+```
+$ qamel docker -h
+Build QML app using Docker image.
+Possible values are "linux", "linux-static", "win32", "win32-static", "win64" and "win64-static".
+
+Usage:
+  qamel docker [target] [flags]
+
+Flags:
+      --copy-deps       copy dependencies for app with dynamic linking
+  -h, --help            help for docker
+  -o, --output string   location for executable file
+  -t, --tags strings    space-separated list of build tags to satisfied during the build
 ```
 
 Profile Command
