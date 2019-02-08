@@ -10,7 +10,7 @@ To install `qamel`, run these commands :
 
 ```
 go get -u -v github.com/RadhiFadlillah/qamel/qamel
-go get -d -v github.com/RadhiFadlillah/qamel
+go get -u -d -v github.com/RadhiFadlillah/qamel
 ```
 
 Wait until the installation finished. Once finished, you can run `qamel --help` to check :
