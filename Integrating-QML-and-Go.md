@@ -1,8 +1,10 @@
 In QML app, usually QML only used for creating the view and its logic, while the more advanced and performance-intensive tasks is implemented in the binding base language, which in `qamel` case is Go. For `qamel`, to communicate between QML and Go code, we need a "bridge" in form of a `QmlObject`. In this tutorial, we will create something like this :
 
-![Screencast QML + Go](https://raw.githubusercontent.com/RadhiFadlillah/qamel/master/example/qml-go/screencast.gif)
+![Screencast QML + Go](https://raw.githubusercontent.com/RadhiFadlillah/qamel/master/examples/qml-go/screencast.gif)
 
-First, create a directory in `GOPATH` for your application. For example `$GOPATH/src/qml-go`. Next we will create a back end as a bridge between QML and Go, so create `backend.go` then write following codes :
+First create a project directory for your application. If you use Go modules, you can put it wherever you want. If you are not using Go modules yet, you need to put it in your `GOPATH`, for example in `$GOPATH/src/qml-go`. 
+
+Next we will create a back end as a bridge between QML and Go, so create `backend.go` then write following codes :
 
 ```go
 package main
@@ -104,7 +106,7 @@ Rectangle {
 At this point, your directory should look like this :
 
 ```
-$GOPATH/src/qml-go/
+path/to/qml-go/
 ├── backend.go
 ├── main.go
 └── res/
