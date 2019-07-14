@@ -1,8 +1,10 @@
 Sometime we need to do long or recurring tasks in the background of the app. In Go, this can be easily done using `goroutine`. In this tutorial, we will create a simple digital clock. This clock works by running `goroutine` in the Go code, which sending `signal` to QML at every second :
 
-![Simple clock with QML + Goroutine](https://raw.githubusercontent.com/RadhiFadlillah/qamel/master/example/qml-goroutine/screencast.gif)
+![Simple clock with QML + Goroutine](https://raw.githubusercontent.com/RadhiFadlillah/qamel/master/examples/qml-goroutine/screencast.gif)
 
-Create a directory in `GOPATH` for your application. For example `$GOPATH/src/qml-goroutine`. Next, create a back end as a bridge between QML and Go. To do it, create `backend.go` and write following codes :
+First create a project directory for your application. If you use Go modules, you can put it wherever you want. If you are not using Go modules yet, you need to put it in your `GOPATH`, for example in `$GOPATH/src/qml-goroutine`.
+
+Next, create a back end as a bridge between QML and Go. To do it, create `backend.go` and write following codes :
 
 ```go
 package main
@@ -92,7 +94,7 @@ Rectangle {
 At this point, your directory should look like this :
 
 ```
-$GOPATH/src/qml-goroutine/
+path/to/qml-goroutine/
 ├── backend.go
 ├── main.go
 └── res/
