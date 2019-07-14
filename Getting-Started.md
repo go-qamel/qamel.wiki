@@ -1,6 +1,6 @@
 As usual, we will create a simple "Hello World" app :
 
-![Hello world screenshot](https://raw.githubusercontent.com/RadhiFadlillah/qamel/master/example/hello-world/screenshot.png)
+![Hello world screenshot](https://raw.githubusercontent.com/RadhiFadlillah/qamel/master/examples/hello-world/screenshot.png)
 
 First create a directory in `GOPATH` for your application. For example `$GOPATH/src/hello-world`. After that, create `main.go` within the directory, then write following codes :
 
