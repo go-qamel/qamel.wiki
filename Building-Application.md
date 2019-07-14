@@ -15,6 +15,8 @@ With that said, there are two ways of building `qamel` app: using Docker image o
 Using Docker Image
 ---
 
+This method is preferrable, especially if you don't want to build Qt by yourself.
+
 - Make sure `qamel` and `docker` is already installed on your system and accessible from your `$PATH`.
 - Enter your project's directory from terminal by running `cd $GOPATH/src/project-dir`.
 - Run `qamel docker <target>` and wait until the build finished. 
