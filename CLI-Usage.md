@@ -6,7 +6,8 @@ Main Command
 The main command can be used by running `qamel` in terminal :
 
 ```
-$ qamel -hqamel is tools and binding for creating GUI app in Go using Qt + QML
+$ qamel -h
+qamel is tools and binding for creating GUI app in Go using Qt + QML
 
 Usage:
   qamel [command]
@@ -40,6 +41,7 @@ Flags:
   -h, --help             help for build
   -o, --output string    location for executable file
   -p, --profile string   profile that used for building app
+      --skip-vendoring   if uses Go module, skip updating project's vendor
   -t, --tags strings     space-separated list of build tags to satisfied during the build
 ```
 
@@ -57,10 +59,11 @@ Usage:
   qamel docker [target] [flags]
 
 Flags:
-      --copy-deps       copy dependencies for app with dynamic linking
-  -h, --help            help for docker
-  -o, --output string   location for executable file
-  -t, --tags strings    space-separated list of build tags to satisfied during the build
+      --copy-deps        copy dependencies for app with dynamic linking
+  -h, --help             help for docker
+  -o, --output string    location for executable file
+      --skip-vendoring   if uses Go module, skip updating project's vendor
+  -t, --tags strings     space-separated list of build tags to satisfied during the build
 ```
 
 Profile Command
