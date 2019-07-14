@@ -2,7 +2,7 @@ As usual, we will create a simple "Hello World" app :
 
 ![Hello world screenshot](https://raw.githubusercontent.com/RadhiFadlillah/qamel/master/examples/hello-world/screenshot.png)
 
-First create a directory in `GOPATH` for your application. For example `$GOPATH/src/hello-world`. After that, create `main.go` within the directory, then write following codes :
+First create a project directory for your application. If you use Go modules, you can put it wherever you want. If you are not using Go modules yet, you need to put it in your `GOPATH`, for example in `$GOPATH/src/hello-world`. After that, create `main.go` within the directory, then write following codes :
 
 ```go
 package main
