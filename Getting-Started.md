@@ -52,7 +52,7 @@ Rectangle {
 At this point, your directory should look like this :
 
 ```
-$GOPATH/src/hello-world/
+path/to/hello-world/
 ├── main.go
 └── res/
     └── main.qml
