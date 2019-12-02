@@ -12,7 +12,7 @@ package main
 import (
 	"time"
 
-	"github.com/RadhiFadlillah/qamel"
+	"github.com/go-qamel/qamel"
 )
 
 // BackEnd is the bridge for communicating between QML and Go
@@ -41,7 +41,7 @@ package main
 import (
 	"os"
 
-	"github.com/RadhiFadlillah/qamel"
+	"github.com/go-qamel/qamel"
 )
 
 func init() {
@@ -101,4 +101,4 @@ path/to/qml-goroutine/
     └── main.qml
 ```
 
-Once finished, all you need to do is [build the app](https://github.com/RadhiFadlillah/qamel/wiki/Building-Application) and run it.
+Once finished, all you need to do is [build the app](https://github.com/go-qamel/qamel/wiki/Building-Application) and run it.

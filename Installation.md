@@ -9,8 +9,8 @@ Before installing this binding, make sure Go already installed on your system. T
 To install `qamel`, run these commands :
 
 ```
-go get -u -v github.com/RadhiFadlillah/qamel/cmd/qamel
-go get -u -d -v github.com/RadhiFadlillah/qamel
+go get -u -v github.com/go-qamel/qamel/cmd/qamel
+go get -u -d -v github.com/go-qamel/qamel
 ```
 
 Wait until the installation finished. Once finished, you can run `qamel -h` to check :

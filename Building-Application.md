@@ -29,7 +29,7 @@ There are several [targets](https://hub.docker.com/r/radhifadlillah/qamel/tags) 
 - win64
 - win64-static
 
-For more details, check documentation for [CLI usage](https://github.com/RadhiFadlillah/qamel/wiki/CLI-Usage).
+For more details, check documentation for [CLI usage](https://github.com/go-qamel/qamel/wiki/CLI-Usage).
 
 Manual Set Up
 ---

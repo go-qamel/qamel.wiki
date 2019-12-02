@@ -1,4 +1,4 @@
-To enable live reload, all we need to do is start [`WatchResourceDir`](https://godoc.org/github.com/RadhiFadlillah/qamel#Viewer.WatchResourceDir) from the `Viewer`. For example, open the [Hello World](https://github.com/RadhiFadlillah/qamel/wiki/Getting-Started) app, then modify `main.go` file into like this :
+To enable live reload, all we need to do is start [`WatchResourceDir`](https://godoc.org/github.com/go-qamel/qamel#Viewer.WatchResourceDir) from the `Viewer`. For example, open the [Hello World](https://github.com/go-qamel/qamel/wiki/Getting-Started) app, then modify `main.go` file into like this :
 
 ```go
 package main
@@ -8,7 +8,7 @@ import (
 	"os"
 	fp "path/filepath"
 
-	"github.com/RadhiFadlillah/qamel"
+	"github.com/go-qamel/qamel"
 )
 
 func main() {

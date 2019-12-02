@@ -159,7 +159,7 @@ A signal must fulfill following requirements :
 - The function must not have any return value. However, it can has as many parameters as needed.
 - Each signal must have an unique name.
 
-For example on how to use `signal`, check out the [example](https://github.com/RadhiFadlillah/qamel/wiki/Modifying-QML-from-Goroutine) on using goroutine with QML.
+For example on how to use `signal`, check out the [example](https://github.com/go-qamel/qamel/wiki/Modifying-QML-from-Goroutine) on using goroutine with QML.
 
 Supported Data Types
 ---
